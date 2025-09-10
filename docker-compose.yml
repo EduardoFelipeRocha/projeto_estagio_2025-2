@@ -1,0 +1,29 @@
+services:
+  web:
+    container_name: projeto_estagio
+    build: .
+    ports:
+      - "8000:8000"
+    depends_on:    
+      - db
+    env_file:
+      - djangoapp/.env
+    networks:
+      - shared-network
+    volumes:
+      - ./djangoapp:/djangoapp
+  db:
+    image: postgres:latest
+    env_file:
+      - djangoapp/.env
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - shared-network
+networks:
+  shared-network:
+    driver: bridge
+volumes:
+  db_data:
