@@ -1,69 +1,70 @@
-# 📦 Projeto CRUD com Django, Docker e PostgreSQL
+📦 CRUD com Django, Docker e PostgreSQL
 
-Este é um projeto simples de CRUD (Create, Read, Update, Delete) desenvolvido com **Django**, utilizando **Docker** para conteinerização e **PostgreSQL** como banco de dados. Ideal para estudos, testes ou como base para projetos maiores.
+Um projetinho simples de CRUD (Create, Read, Update, Delete) feito com Django, rodando em containers Docker e usando PostgreSQL como banco de dados.
+Perfeito para aprender, testar ou até mesmo servir de base para algo maior.
 
-## 🔧 Tecnologias Utilizadas
+🔧 Tecnologias
 
-- 🐍 Django (backend)
-- 🐘 PostgreSQL (banco de dados)
-- 🐳 Docker & Docker Compose (infraestrutura)
-- ⚙️ Gunicorn + Nginx (opcional para produção)
+🐍 Django → backend rápido e prático
 
-## 🚀 Funcionalidades
+🐘 PostgreSQL → banco de dados robusto
 
-- Cadastro, visualização, edição e exclusão de registros
-- Interface administrativa do Django
-- Configuração pronta para ambiente de desenvolvimento com Docker
+🐳 Docker & Docker Compose → pra subir tudo de forma organizada
 
-## 📁 Estrutura do Projeto
+🚀 O que o projeto faz
 
+Criar, listar, editar e excluir registros
+
+Interface administrativa nativa do Django
+
+Configuração pronta para rodar em Docker (sem dor de cabeça 😎)
+
+📁 Estrutura
 .
-├── app/ # Código do projeto Django
-├── docker/ # Configurações de Docker (nginx, postgres, etc)
-├── .env # Variáveis de ambiente
-├── docker-compose.yml # Orquestração com Docker Compose
-├── Dockerfile # Build da imagem do Django
-└── README.md # Este arquivo
+├── app/                # Código do Django
+├── docker/             # Configurações extras (nginx, postgres, etc)
+├── .env                # Variáveis de ambiente
+├── docker-compose.yml  # Orquestração com Docker
+├── Dockerfile          # Build da imagem do Django
+└── README.md           # Este arquivo
 
-bash
-Copiar código
+▶️ Como rodar
 
-## ▶️ Como rodar o projeto
+Clone o repositório:
 
-1. **Clone o repositório:**
-
-```bash
 git clone https://github.com/seu-usuario/nome-do-repo.git
 cd nome-do-repo
-Crie o arquivo .env com base no .env.example:
 
-bash
-Copiar código
+
+Copie o arquivo de exemplo de variáveis de ambiente:
+
 cp .env.example .env
-Suba os containers com Docker Compose:
 
-bash
-Copiar código
+
+Suba os containers:
+
 docker-compose up --build
-Acesse o projeto no navegador:
 
-arduino
-Copiar código
-http://localhost:8000
+
+Abra no navegador:
+👉 http://localhost:8000
+
 🧪 Comandos úteis
-Criar superusuário:
 
-bash
-Copiar código
+Criar um superusuário:
+
 docker-compose exec web python manage.py createsuperuser
+
+
 Rodar migrações:
 
-bash
-Copiar código
 docker-compose exec web python manage.py migrate
-🛠️ Em desenvolvimento
-Este projeto ainda está em desenvolvimento. Contribuições, sugestões e melhorias são bem-vindas!
+
+🛠️ Status
+
+O projeto ainda está em desenvolvimento.
+Se quiser contribuir, sugerir melhorias ou usar como base, fique à vontade! 🤝
 
 📄 Licença
-Este projeto está licenciado sob a MIT License.
 
+Licenciado sob a MIT License.
